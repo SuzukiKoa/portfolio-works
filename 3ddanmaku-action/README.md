@@ -26,6 +26,10 @@
 
 詳しい解説はポートフォリオサイトの技術記事にあります。
 
+- [Timeline記事](https://suzukikoa.github.io/portfolio/articles/timeline.html)
+- [リンク弾記事](https://suzukikoa.github.io/portfolio/articles/link-bullet.html)
+- [当たり判定記事](https://suzukikoa.github.io/portfolio/articles/collision.html)
+
 ## スクリーンショット
 
-screenshots/ フォルダ参照（サイトにも掲載）。
+ポートフォリオサイトの Works に掲載しています。
