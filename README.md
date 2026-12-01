@@ -10,9 +10,9 @@
 | 作品 | ジャンル | 技術 | フォルダ |
 |---|---|---|---|
 | 3DdanmakuAction | 3D弾幕アクション | Unity / C#、DirectX (DxLib) / C++ | [3ddanmaku-action](3ddanmaku-action/) |
-| PouringTea | 3D・紅茶を注ぐゲーム | [要確認] | [pouring-tea](pouring-tea/) |
-| ScareZone | 一人称ホラー | [要確認] | [scare-zone](scare-zone/) |
-| WHITE RUNNER | エンドレスランナー | [要確認] | [white-runner](white-runner/) |
+| PouringTea | 3D・紅茶を注ぐゲーム | Unity / C# | [pouring-tea](pouring-tea/) |
+| ScareZone | 一人称ホラー | Unity / C# | [scare-zone](scare-zone/) |
+| WHITE RUNNER | エンドレスランナー | Unity / C# | [white-runner](white-runner/) |
 
 ## 読み方
 
