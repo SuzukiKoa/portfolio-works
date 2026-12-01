@@ -20,7 +20,9 @@
 
 ## 見てほしいコード（code/ フォルダ）
 
-- [ ] （核になる自作コードを 1〜3ファイル入れる）
+- `DoorInteract.cs` / `IInteractable.cs` — インタラクトの仕組みとドア開閉（ロック中は開かない分岐含む）
+- `PlayerController.cs` — 一人称移動と懐中電灯（アイテム所持で使用可になるライト）の制御
+- `JumpScareTrigger.cs` — 驚かせ演出のトリガー
 
 ## 未確認
 

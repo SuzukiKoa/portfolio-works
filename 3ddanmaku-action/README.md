@@ -13,11 +13,16 @@
 
 ## 見てほしいコード（code/ フォルダ）
 
-以下は **DirectX (C++) 版** の実装です。Unity版はコルーチンを使用しています。
+### code/directx/ — DirectX (C++) 版
 
-- [ ] Timeline クラス — Unityのコルーチンに相当する仕組みの自作（Do / Wait のステップを毎フレーム進める）
-- [ ] リンク弾のID管理
-- [ ] 当たり判定 Enter / Stay / Exit の管理
+- `TimeLine.h` / `TimeLine.cpp` — Unityのコルーチンに相当する仕組みの自作（Do / Wait のステップを毎フレーム進める）
+- `BulletManager.h` / `BulletManager.cpp`、`BulletLinkLine.h` / `BulletLinkLine.cpp` — リンク弾のID管理。弾にIDを発行し、線は実体を持たずIDだけを保持して毎フレーム実体を引く
+- `CollisionManager.h` / `CollisionManager.cpp` — 当たり判定 Enter / Stay / Exit の管理
+
+### code/unity/ — Unity (C#) 版
+
+- `BulletLinkManager.cs` / `BulletLinkLine.cs` — リンク弾。Unity版は弾の参照を直接保持しており、ID化はDirectX版で行った
+- `PlayerAttack.cs` — 肥大化したPlayerControllerから攻撃を分離したもの
 
 詳しい解説はポートフォリオサイトの技術記事にあります。
 

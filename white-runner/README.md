@@ -20,7 +20,8 @@
 
 ## 見てほしいコード（code/ フォルダ）
 
-- [ ] （核になる自作コードを 1〜3ファイル入れる。ハイスコア保存まわりが候補）
+- `GameManager.cs` — スコア管理、PlayerPrefsによるハイスコア保存とNEW RECORD判定、ゲームの状態管理（外部サービス連携として UnityroomApiClient を使用）
+- `RoadSegment.cs` — 道セグメントの生成・移動まわり
 
 ## 未確認
 

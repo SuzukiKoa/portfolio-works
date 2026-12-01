@@ -1,10 +1,9 @@
 # portfolio-works
 
 鈴木 瑚亜（Koa Suzuki）のゲーム作品まとめリポジトリです。
-プロジェクト丸ごとではなく、各作品の **概要・スクリーンショット・核になる自作コード** だけを公開しています。
+各作品の概要・スクリーンショット・一部コードを公開しています。
 
 - ポートフォリオサイト: https://suzukikoa.github.io/portfolio/
-- GitHub: https://github.com/suzukikoa
 
 ## 作品一覧
 
@@ -14,13 +13,12 @@
 | PouringTea | 3D・紅茶を注ぐゲーム | [要確認] | [pouring-tea](pouring-tea/) |
 | ScareZone | 一人称ホラー | [要確認] | [scare-zone](scare-zone/) |
 | WHITE RUNNER | エンドレスランナー | [要確認] | [white-runner](white-runner/) |
-| 棒人間アクション（タイトル未確認） | 2Dアクション | [要確認] | [stick-figure-action](stick-figure-action/) |
 
 ## 読み方
 
-- 各フォルダの `README.md` に、概要・担当・工夫点を書いています
-- `code/` には、その作品で見てほしい自作コードだけを入れています
-- `screenshots/` には、プレイ画面のスクリーンショットを入れています
+- `README.md`       ：概要や工夫点を書いています
+- `code/`           ：その作品で見てほしいコードを入れています
+- `screenshots/`    ：プレイ画面のスクリーンショットを入れています
 
 ## 公開範囲について
 
