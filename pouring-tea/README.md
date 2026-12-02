@@ -7,6 +7,19 @@
 - 制作期間: 2年生前期（2025年度）
 - 担当: 個人制作
 
+## プレイ動画
+
+- [プレイ動画（約55秒、見どころ抜粋）](videos/pouring-tea.mp4)
+
+## スクリーンショット
+
+![タイトル画面](screenshots/title.webp)
+![遊び方画面](screenshots/how-to-play.webp)
+![紅茶を注ぐプレイ画面](screenshots/pouring.webp)
+![結果の「ELEGANT」表示](screenshots/elegant.webp)
+![複数のカップに注ぐステージ](screenshots/multi-cup.webp)
+![障害物のあるステージ](screenshots/t-bar-stage.webp)
+
 ## 遊び方・流れ
 
 - タイトル画面:「ELEGANT START」「How To Play」

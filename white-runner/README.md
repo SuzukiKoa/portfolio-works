@@ -8,6 +8,18 @@
 - 担当: 個人制作
 - プレイ: [unityroom で公開中](https://unityroom.com/games/sktg_whiterunner)（ブラウザでそのまま遊べます）
 
+## プレイ動画
+
+- [プレイ動画（約49秒、見どころ抜粋）](videos/white-runner.mp4)
+
+## スクリーンショット
+
+![タイトル画面](screenshots/title.webp)
+![設定画面（BGM／SEとキー設定）](screenshots/settings.webp)
+![カウントダウン](screenshots/countdown.webp)
+![プレイ画面](screenshots/gameplay.webp)
+![ゲームオーバー・NEW RECORD表示](screenshots/game-over.webp)
+
 ## 遊び方・流れ
 
 - タイトル画面:「WHITE RUNNER」「START」「Setting」、ハイスコア表示あり

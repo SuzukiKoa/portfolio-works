@@ -7,6 +7,19 @@
 - 制作期間: 2年生後期（2025年度）
 - 担当: 個人制作
 
+## プレイ動画
+
+- [プレイ動画（約50秒、見どころ抜粋）](videos/scarezone.mp4)
+
+## スクリーンショット
+
+![タイトル画面](screenshots/title.webp)
+![懐中電灯の入手](screenshots/flashlight.webp)
+![暗い廊下の探索](screenshots/corridor.webp)
+![絵画の部屋](screenshots/painting.webp)
+![暗証番号パズル](screenshots/keypad.webp)
+![ジャンプスケア](screenshots/jumpscare.webp)
+
 ## 遊び方・流れ
 
 - タイトル画面:「Start」「HowToPlay」「Exit」
