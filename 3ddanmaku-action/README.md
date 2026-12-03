@@ -11,11 +11,17 @@
 
 操作感や弾幕の面白さはイテレーションの速い Unity で確かめ、固まった仕様を DirectX (C++) で作り直しました。
 
+## Git 運用
+
+- Git / GitHub は2年次から使用しています
+- 担当教員との進捗報告に合わせて、週1回程度の頻度で Push しています
+- 機能実装時には、場合によってブランチを分けて作業しています
+
 ## 見てほしいコード（code/ フォルダ）
 
 ### code/directx/ — DirectX (C++) 版
 
-- `TimeLine.h` / `TimeLine.cpp` — Unityのコルーチンに相当する仕組みの自作（Do / Wait のステップを毎フレーム進める）
+- `Timeline.h` / `Timeline.cpp` — Unityのコルーチンに相当する仕組みの自作（Do / Wait のステップを毎フレーム進める）
 - `BulletManager.h` / `BulletManager.cpp`、`BulletLinkLine.h` / `BulletLinkLine.cpp` — リンク弾のID管理。弾にIDを発行し、線は実体を持たずIDだけを保持して毎フレーム実体を引く
 - `CollisionManager.h` / `CollisionManager.cpp` — 当たり判定 Enter / Stay / Exit の管理
 
@@ -32,7 +38,7 @@
 - プレイヤー: `Player`
 - ボス: `BossBase`、`Boss1`〜`Boss3`（基底クラス＋ボスごとの派生）
 - 弾: `BulletManager`、`BulletBase`、`BulletNormal` / `BulletLong` / `BulletLinkLine`
-- 仕組み: `TimeLine`（自作）、`CollisionManager`（当たり判定）
+- 仕組み: `Timeline`（自作）、`CollisionManager`（当たり判定）
 - その他: `Camera`、`Floor`、`Gauge` / `GaugeController`、`SoundManager`
 
 ### Unity版（C#）
@@ -56,7 +62,7 @@ flowchart LR
 
 ## 設計メモ（割り切りと改善点）
 
-- **Timeline の Wait**: 経過時間が指定を超えた分は次のステップに引き継がず、タイマーを 0 に戻しています。弾幕のタイミング誤差としては実用上問題にならなかったための割り切りです。厳密にするなら「タイマーから指定秒数を引く」形に変えます
+- **Timeline の Wait**: 当初は、経過時間が指定を超えた分を引き継がずタイマーを 0 に戻す割り切りでした。2026年12月に、フレーム内で使える時間を管理し、余った時間を次のステップへ引き継ぐ形に修正しました（フレームレートによってタイミングがずれうるため）
 - **弾IDの重複防止**: IDの発行は `BulletManager` の1か所だけに絞り、単調増加カウンタで採番しています。0 は「無効なID」として予約し、未発行と区別しています
 - **当たり判定の計算量**: `CollisionManager` は登録された全オブジェクトのペアを事前に作り、各ペアが「前フレーム当たっていたか」を保持して Enter / Stay / Exit を判定します。ペア数は対象数の二乗で増えるため、登録対象はプレイヤーやボスなどの少数に絞っています（弾は対象に含めていません）
 
